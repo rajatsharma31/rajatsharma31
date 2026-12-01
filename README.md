@@ -88,7 +88,7 @@
 
 <div align="center">
 
-### ✨ "Good design is invisible. Great code is reliable."
+### ✨ "Good Design is invisible. Great code is reliable."
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=100&section=footer" alt="Footer" />
 
