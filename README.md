@@ -1,6 +1,6 @@
  <div align="center">
 
-# Hi!, I'm Rajat Sharma ✦
+# Hii!, I'm Rajat Sharma ✦
 
 ### Frontend & UI Enthusiast | Building Clean, Modern Web Experiences
 
